@@ -35,3 +35,5 @@ Copy `.env.example` to `.env.local` and set the EmailJS service ID, template ID,
 ## Deploy
 
 Import the repository into Vercel with the Vite preset, or into Netlify with the settings already in `netlify.toml`. The build command is `npm run build` and the publish directory is `dist`. The SPA rewrites allow old route links to redirect to sections and unknown URLs to render the in-app 404. Once you choose a production domain, add its absolute URL as the canonical and Open Graph URL in `index.html`.
+
+For GitHub Pages, run `npm run build:pages` and publish the contents of `dist/` at the root of the `gh-pages` branch. This build serves assets from `/Portfolio/` and includes the static `404.html` fallback.

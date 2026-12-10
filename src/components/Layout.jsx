@@ -17,7 +17,7 @@ export default function Layout({ children, isHome = true }) {
   const toggle = useRef(null);
   const nav = useRef(null);
   const { active, showTop, scrollYProgress } = useSectionNavigation(isHome);
-  const hrefFor = id => (isHome ? '' : '/') + '#' + id;
+  const hrefFor = id => (isHome ? '' : import.meta.env.BASE_URL) + '#' + id;
 
   return <>
     <a href="#main-content" className="skip-link">Skip to content</a>

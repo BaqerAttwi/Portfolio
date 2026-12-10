@@ -6,7 +6,7 @@ export default function NotFound() {
     <div className="container standalone">
       <h1>Page not found</h1>
       <p>The page you’re looking for may have moved.</p>
-      <a className="button primary" href="/"><FiArrowLeft aria-hidden="true" />Back to home</a>
+      <a className="button primary" href={import.meta.env.BASE_URL}><FiArrowLeft aria-hidden="true" />Back to home</a>
     </div>
   </Layout>;
 }

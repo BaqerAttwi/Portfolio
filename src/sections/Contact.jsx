@@ -107,7 +107,7 @@ export default function Contact() {
             {url ? <a href={url} {...(url.startsWith('https:') ? { target: '_blank', rel: 'noreferrer' } : {})}>{label}</a> : label}
           </li>)}</ul>
         </section>
-        <a className="button secondary cv-download" href={profile.cv} download><FiDownload aria-hidden="true" />Download CV</a>
+        <a className="button secondary cv-download" href={import.meta.env.BASE_URL + profile.cv} download><FiDownload aria-hidden="true" />Download CV</a>
       </aside>
     </div>
   </Reveal>;
