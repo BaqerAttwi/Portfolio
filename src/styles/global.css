@@ -64,8 +64,8 @@ main:focus { outline: 0; }
 .socials a { display: grid; place-items: center; color: var(--muted); width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 5px; }
 .socials a:hover { color: var(--gold-light); border-color: var(--gold); }
 
-.hero { position: relative; display: grid; align-content: center; background: radial-gradient(ellipse at 78% 44%, #183455 0%, transparent 58%), linear-gradient(123deg, var(--dark-navy), var(--navy)); border-bottom: 1px solid var(--line); }
-.hero-inner { display: grid; align-items: center; gap: 3px; padding-block: 61px 26px; }
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; background: radial-gradient(ellipse at 78% 44%, #183455 0%, transparent 58%), linear-gradient(123deg, var(--dark-navy), var(--navy)); border-bottom: 1px solid var(--line); }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 3px; padding-block: 61px 26px; }
 .hero-copy { z-index: 1; }
 .hero-location { display: inline-flex; align-items: center; gap: 8px; color: var(--gold-light); text-transform: uppercase; font-size: .68rem; letter-spacing: .15em; margin-bottom: 23px; }
 .hero-location svg { font-size: .9rem; }
