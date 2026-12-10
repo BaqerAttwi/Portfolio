@@ -1,0 +1,46 @@
+.section-label {
+  margin-bottom: 12px;
+  color: var(--gold-light);
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.project-entry { border-top: 1px solid var(--line); }
+.project-entry:last-child { border-bottom: 1px solid var(--line); }
+.project-copy > p:first-child { color: rgb(248 246 240 / 70%); }
+.tech-text { margin-top: 11px; color: var(--muted); font-size: .73rem; line-height: 1.8; }
+.tech-text > span { display: inline-block; }
+.tech-divider { color: var(--gold-light); white-space: pre; }
+
+.project-row {
+  display: grid;
+  gap: 15px;
+  padding-block: clamp(29px, 5vw, 60px);
+}
+.project-heading h3 { font-size: clamp(1.7rem, 3.6vw, 2.85rem); letter-spacing: -.035em; }
+.project-meta { color: var(--gold-light); font-size: .67rem; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 8px; }
+.project-copy { max-width: 440px; }
+.project-copy .text-link { margin-top: 12px; }
+.project-details summary { list-style: none; cursor: pointer; }
+.project-details summary::-webkit-details-marker { display: none; }
+.project-details[open] summary span { transform: rotate(90deg); }
+.project-details > p { font-size: .88rem; margin-top: 9px; }
+.project-details summary span { transition: transform .2s ease; }
+
+.skills-list { display: grid; column-gap: clamp(25px, 6vw, 90px); }
+.skill-group { height: 100%; border-top: 1px solid var(--line); padding-block: 18px 24px; }
+.skill-group .tech-text { margin-top: 8px; }
+.credentials { border-top: 1px solid var(--line); }
+.credentials > p { padding-block: 13px; border-bottom: 1px solid var(--line); }
+.credentials strong { display: block; color: var(--off-white); font-size: .95rem; }
+.credentials span { font-size: .83rem; }
+.contact-form, .contact-details { padding-top: 17px; border-top: 1px solid var(--line); }
+
+@media (min-width: 760px) {
+  .project-row { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(35px, 8vw, 115px); align-items: start; }
+  .project-entry:nth-child(even) .project-heading { grid-area: 1 / 2; }
+  .project-entry:nth-child(even) .project-copy { grid-area: 1 / 1; }
+  .skills-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
