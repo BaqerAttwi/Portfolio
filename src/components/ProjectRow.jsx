@@ -12,11 +12,11 @@ export default function ProjectRow({ project }) {
       <TechText items={project.stack} />
       {project.url
         ? <a className="text-link" href={project.url} target="_blank" rel="noreferrer"
-            aria-label={'View project: ' + project.title + ' (opens in a new tab)'}>
-            View project <span aria-hidden="true">→</span>
+            aria-label={'Open live site for ' + project.title + ' (opens in a new tab)'}>
+            Open live site <span aria-hidden="true">↗</span>
           </a>
         : <details className="project-details">
-            <summary className="text-link" aria-label={'View project: ' + project.title}>View project <span aria-hidden="true">→</span></summary>
+            <summary className="text-link" aria-label={'Project details: ' + project.title}>Project details <span aria-hidden="true">→</span></summary>
             <p>{project.description}</p>
           </details>}
     </div>
