@@ -1,0 +1,1 @@
+import{j as s,R as i,T as t}from"./index-wgYtNnhr.js";import{s as a}from"./career-Bjb8DmXs.js";function c(){return s.jsx("div",{className:"skills-list",children:a.map((l,e)=>s.jsx(i,{delay:e%3*.07,children:s.jsxs("article",{className:"skill-group",children:[s.jsx("h3",{children:l.title}),s.jsx(t,{items:l.items})]})},l.title))})}export{c as default};
