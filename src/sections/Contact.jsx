@@ -107,7 +107,11 @@ export default function Contact() {
             {url ? <a href={url} {...(url.startsWith('https:') ? { target: '_blank', rel: 'noreferrer' } : {})}>{label}</a> : label}
           </li>)}</ul>
         </section>
-        <a className="button secondary cv-download" href={import.meta.env.BASE_URL + profile.cv} download><FiDownload aria-hidden="true" />Download CV</a>
+        <div className="cv-downloads" role="group" aria-label="Download a CV">
+          {profile.cvs.map(({ title, file }) => <a key={file} className="button secondary cv-download" href={import.meta.env.BASE_URL + file} download>
+            <FiDownload aria-hidden="true" />{title}
+          </a>)}
+        </div>
       </aside>
     </div>
   </Reveal>;

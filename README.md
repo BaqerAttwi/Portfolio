@@ -29,7 +29,7 @@ Copy `.env.example` to `.env.local` and set the EmailJS service ID, template ID,
 - Identity, qualifications, navigation, contact information and capabilities are in `src/data/profile.js`.
 - Project descriptions and stacks are in `src/data/projects.js`.
 - Experience and skills are in `src/data/career.js`.
-- The linked CV is `public/mohammad-attwi-cv.pdf`.
+- The Web Development and IT & Systems CVs are `public/mohammad-attwi-web-cv.pdf` and `public/mohammad-attwi-it-cv.pdf`.
 - SEO and Open Graph metadata are in `index.html`.
 
 ## Deploy

@@ -15,7 +15,10 @@ export const profile = {
   education: 'BSc Computer Science',
   university: 'Lebanese International University (LIU)',
   certification: 'Cisco CCNA certified',
-  cv: 'mohammad-attwi-cv.pdf',
+  cvs: [
+    { title: 'Web Development CV', file: 'mohammad-attwi-web-cv.pdf' },
+    { title: 'IT & Systems CV', file: 'mohammad-attwi-it-cv.pdf' },
+  ],
 };
 
 export const specialties = [
