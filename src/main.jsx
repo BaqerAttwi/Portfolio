@@ -7,6 +7,7 @@ import { Loading } from './components/Section';
 import Portfolio from './sections/Portfolio';
 import './styles/global.css';
 import './styles/editorial.css';
+import './styles/refresh.css';
 
 const NotFound = lazy(() => import('./sections/NotFound'));
 const legacyPaths = ['about', 'projects', 'experience', 'skills', 'contact'];

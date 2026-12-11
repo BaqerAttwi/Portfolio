@@ -13,7 +13,7 @@
   --gold-gradient: linear-gradient(109deg, #f8e7b9, #d8b357 65%, #c9a227);
   --error: #f8dfaa;
   --sans: Inter, system-ui, sans-serif;
-  --display: 'Playfair Display', Georgia, serif;
+  --display: var(--sans);
   --mono: 'JetBrains Mono', monospace;
   --header-height: 68px;
 }
@@ -52,8 +52,7 @@ main:focus { outline: 0; }
 .nav.open { display: grid; position: absolute; inset: 100% 0 auto; padding: 10px 20px 18px; background: var(--dark-navy); border-bottom: 1px solid var(--line); }
 .nav a { position: relative; color: var(--muted); font-size: .83rem; font-weight: 500; padding: 10px; text-decoration: none; }
 .nav a:hover, .nav a[aria-current] { color: var(--gold-light); }
-.nav a[aria-current]::after { content: ''; position: absolute; height: 1px; width: 16px; background: var(--gold); bottom: 4px; left: 10px; }
-.section-dots { display: none; }
+
 .icon-button { display: grid; place-items: center; width: 42px; height: 42px; background: var(--dark-navy); color: var(--gold-light); border: 1px solid var(--line); border-radius: 5px; text-decoration: none; }
 .icon-button:hover { border-color: var(--gold); box-shadow: 0 0 18px #c9a22726; }
 .scroll-top { position: fixed; bottom: 18px; right: 18px; z-index: 6; }
@@ -68,19 +67,16 @@ main:focus { outline: 0; }
 .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 3px; padding-block: 61px 26px; }
 .hero-copy { z-index: 1; }
 .hero-location { display: inline-flex; align-items: center; gap: 8px; color: var(--gold-light); text-transform: uppercase; font-size: .68rem; letter-spacing: .15em; margin-bottom: 23px; }
-.hero-location svg { font-size: .9rem; }
+
 .hero h1 { color: var(--off-white); font-size: clamp(3rem, 10vw, 5.95rem); line-height: 1.01; letter-spacing: -.05em; }
 .hero h1 span, .section-heading h2 { background: var(--gold-gradient); background-clip: text; color: transparent; }
 .hero h1 span { display: block; padding-bottom: .08em; }
 .hero-role { color: var(--off-white); font-size: clamp(.87rem, 1.65vw, 1.12rem); font-weight: 600; margin-top: 15px; }
 .hero-tagline { max-width: 36ch; font-size: clamp(.95rem, 1.65vw, 1.13rem); margin-top: 10px; }
-.typed { display: flex; align-items: center; gap: 8px; color: var(--gold-light); font-size: .76rem; min-height: 24px; margin-top: 16px; }
-.typed span { width: 15px; height: 1px; background: var(--gold); }
-.typed i { width: 1px; height: 1em; background: currentColor; animation: blink 1s steps(2, start) infinite; }
-@keyframes blink { to { visibility: hidden; } }
+
 .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 25px; }
 .hero-visual { min-width: 0; display: grid; place-items: center; }
-.infrastructure { width: 100%; max-width: 550px; aspect-ratio: 560 / 500; display: grid; place-items: center; }
+
 .hero-bottom { display: flex; justify-content: center; padding-bottom: 25px; }
 .scroll-cue { display: inline-flex; align-items: center; gap: 9px; color: var(--muted); text-decoration: none; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; }
 .scroll-cue:hover, .scroll-cue svg { color: var(--gold-light); }
@@ -160,12 +156,6 @@ main:focus { outline: 0; }
   .hero-inner { gap: 20px; min-height: 625px; }
   .hero-actions .button { min-height: 50px; padding-inline: 22px; }
 
-  .section-dots { position: fixed; right: 13px; top: 50%; transform: translateY(-50%); z-index: 5; display: grid; }
-  .section-dots a { position: relative; width: 25px; height: 25px; display: grid; place-items: center; text-decoration: none; }
-  .section-dots a::before { content: ''; width: 7px; height: 7px; border: 1px solid var(--gold-light); border-radius: 50%; }
-  .section-dots a[aria-current]::before { background: var(--gold-light); box-shadow: 0 0 10px #c9a2278e; }
-  .section-dots span { position: absolute; top: 50%; right: 29px; transform: translateY(-50%); background: var(--dark-navy); color: var(--gold-light); border: 1px solid var(--line); border-radius: 4px; padding: 3px 8px; white-space: nowrap; font-size: .72rem; opacity: 0; pointer-events: none; }
-  .section-dots a:hover span, .section-dots a:focus-visible span { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

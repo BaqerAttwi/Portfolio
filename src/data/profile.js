@@ -5,7 +5,6 @@ export const profile = {
   title: 'Full-Stack Web Developer & IT Systems Engineer',
   tagline: 'I build web applications and run the infrastructure behind them.',
   summary: 'I design, build, deploy and maintain production web applications with React, Node.js and MySQL on Linux. I also own company infrastructure end to end, from Microsoft 365, networking and telephony to endpoint security and monitoring. I automate business processes with Power Automate and Python.',
-  roles: ['Full-Stack Developer', 'IT Systems Engineer', 'Automation & Integration', 'Python Automation', 'Network & Cloud'],
   email: 'baqer.atwi@gmail.com',
   phone: '+961 81 641 596',
   tel: '+96181641596',
@@ -18,6 +17,12 @@ export const profile = {
   certification: 'Cisco CCNA certified',
   cv: 'mohammad-attwi-cv.pdf',
 };
+
+export const specialties = [
+  { id: 'web', title: 'Web applications', detail: 'React / Node.js / MySQL' },
+  { id: 'infrastructure', title: 'Infrastructure', detail: 'Linux / Microsoft 365 / Networking' },
+  { id: 'automation', title: 'Automation', detail: 'Python / Power Automate' },
+];
 
 export const navigation = [
   { id: 'home', label: 'Home' },

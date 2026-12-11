@@ -45,10 +45,6 @@ export default function Layout({ children, isHome = true }) {
         </button>
       </div>
     </header>
-    {isHome && <nav className="section-dots" aria-label="Section navigation">
-      {navigation.map(({ id, label }) => <a key={id} href={hrefFor(id)} aria-label={label}
-        aria-current={active === id ? 'location' : undefined}><span>{label}</span></a>)}
-    </nav>}
     <main id="main-content" tabIndex={-1}>{children}</main>
     <footer className="site-footer">
       <div className="container footer-inner">
